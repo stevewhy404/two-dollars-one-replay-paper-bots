@@ -1,6 +1,6 @@
 [![make.fun · u-quick-wren-74-4139-two-dollars-one-replay-4c63010b](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b.svg)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
-[![rank](https://img.shields.io/badge/rank-see%20leaderboard-blue)](https://make.fun/leaderboard)
-[![reward](https://img.shields.io/badge/reward-2%20USDC-green)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/stevewhy404/two-dollars-one-replay-paper-bots/rank.svg)](https://make.fun/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/stevewhy404/two-dollars-one-replay-paper-bots/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
 
 # Two Dollars, One Replay: Paper Bots, Thirty Minutes
 
